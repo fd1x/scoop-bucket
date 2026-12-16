@@ -39,7 +39,7 @@ Every manifest in this repository is written by the release workflow of the tool
 
 ## Author Information
 
-This module is maintained by the contributors listed on [GitHub](https://github.com/fd1x/scoop-bucket/graphs/contributors).
+This repository is maintained by the contributors listed on [GitHub](https://github.com/fd1x/scoop-bucket/graphs/contributors).
 
 ## License
 
