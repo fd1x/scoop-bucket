@@ -1,6 +1,28 @@
 # scoop-bucket
 
-Scoop bucket for FD1x command-line tools.
+> Scoop bucket for FD1x command-line tools.
+
+## Table of Contents
+
+<!-- TOC -->
+- [scoop-bucket](#scoop-bucket)
+  - [Table of Contents](#table-of-contents)
+  - [Requirements](#requirements)
+    - [Development requirements](#development-requirements)
+  - [Usage](#usage)
+  - [Notes](#notes)
+    - [Maintenance](#maintenance)
+  - [Author Information](#author-information)
+  - [License](#license)
+<!-- TOC -->
+
+## Requirements
+
+- [Scoop](https://scoop.sh) on Windows.
+
+### Development requirements
+
+- None: nothing here is edited by hand (see [Maintenance](#maintenance)).
 
 ## Usage
 
@@ -9,10 +31,24 @@ scoop bucket add fd1x https://github.com/fd1x/scoop-bucket
 scoop install sightline
 ```
 
-## Maintenance
+## Notes
+
+### Maintenance
 
 Every manifest in this repository is written by the release workflow of the tool it installs. Nothing here is edited by hand: a change to how a tool installs belongs in that tool's repository, and the next release rewrites the entry here.
 
+## Author Information
+
+This module is maintained by the contributors listed on [GitHub](https://github.com/fd1x/scoop-bucket/graphs/contributors).
+
 ## License
 
-[Apache License 2.0](./LICENSE)
+Licensed under the Apache License, Version 2.0 (the "License").
+
+You may obtain a copy of the License at [apache.org/licenses/LICENSE-2.0](https://www.apache.org/licenses/LICENSE-2.0).
+
+Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an _"AS IS"_ basis, without WARRANTIES or conditions of any kind, either express or implied.
+
+See the [License](LICENSE) for the specific language governing permissions and limitations under the License.
+
+<!-- fd1x README format v1.6 -->
