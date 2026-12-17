@@ -1,19 +1,19 @@
 {
-    "version": "20261207-1",
+    "version": "20261217-1",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/fd1x/backbrief/releases/download/v20261207-1/backbrief_20261207-1_windows_amd64.zip",
+            "url": "https://github.com/fd1x/backbrief/releases/download/v20261217-1/backbrief_20261217-1_windows_amd64.zip",
             "bin": [
                 "backbrief.exe"
             ],
-            "hash": "6ee3cf932ebb9f79434db4b51ca6bff1afa406c6518a7de76f14957e9a29067e"
+            "hash": "1c330ca51f973887ea1b866b276de2acab43951db6fcf01eef49af885442504e"
         },
         "arm64": {
-            "url": "https://github.com/fd1x/backbrief/releases/download/v20261207-1/backbrief_20261207-1_windows_arm64.zip",
+            "url": "https://github.com/fd1x/backbrief/releases/download/v20261217-1/backbrief_20261217-1_windows_arm64.zip",
             "bin": [
                 "backbrief.exe"
             ],
-            "hash": "ed7c028c43b324405f40fbe96e38b6dc5834d9a2478149500dba3b64a9f0f2b2"
+            "hash": "4ca67eba26274c854306b55a52baa474b82c3587229f1812991db9974542d527"
         }
     },
     "homepage": "https://github.com/fd1x/backbrief",
