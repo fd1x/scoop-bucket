@@ -22,7 +22,13 @@
 
 ### Development requirements
 
-- None: nothing here is edited by hand (see [Maintenance](#maintenance)).
+Nothing here is edited by hand (see [Maintenance](#maintenance)); these are for `task lint` only.
+
+- Task `v3.55.0` or [newer](https://taskfile.dev/docs/installation), with `tooling` checked out beside this repository, for `task lint`.
+- markdownlint-cli `v0.50.1` or [newer](https://github.com/igorshubovych/markdownlint-cli), for `task lint`.
+- yamllint `v1.38.0` or [newer](https://github.com/adrienverge/yamllint), for `task lint`.
+- shellcheck `v0.12.0` or [newer](https://github.com/koalaman/shellcheck#installing), for `task lint`.
+- Vale `v3.32.0` or [newer](https://vale.sh/docs/install), for `task lint`.
 
 ## Usage
 
